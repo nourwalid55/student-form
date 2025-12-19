@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Form</title>
+</head>
+<body>
+
+<h2>Student Information Form</h2>
+
+<form>
+
+<section>
+    <h3>Basic Information</h3>
+
+    Degree:
+    <select>
+        <option>Bachelor</option>
+        <option>Master</option>
+        <option>PhD</option>
+    </select>
+    <br><br>
+
+    First Name:
+    <input type="text" required>
+    <br><br>
+
+    Last Name:
+    <input type="text" required>
+    <br><br>
+
+    Student ID:
+    <input type="text">
+</section>
+
+<br>
+
+<section>
+    <h3>Contact Information</h3>
+
+    Gender:
+    <input type="radio" name="gender"> Male
+    <input type="radio" name="gender"> Female
+    <br><br>
+
+    Email:
+    <input type="mailto:dean@gu.edu.eg" required>
+</section>
+
+<br>
+
+<section>
+    <h3>Terms</h3>
+
+    <textarea rows="3" cols="40" readonly>
+By clicking the Send Form button you agree to submit this form.
+    </textarea>
+</section>
+
+<br>
+
+<input type="submit" value="Send Form">
+
+</form>
+
+</body>
+</html>
